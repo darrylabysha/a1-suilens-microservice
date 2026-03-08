@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@tanstack/vue-query": "^5.92.9",
+    "pinia": "^3.0.4"
+  }
+}
